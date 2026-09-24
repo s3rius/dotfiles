@@ -57,6 +57,8 @@ hl.config({
 
     misc = {
         force_default_wallpaper = 0,
+        exit_window_retains_fullscreen = false,
+        on_focus_under_fullscreen = 0,
         close_special_on_empty = true,
     },
     xwayland = {

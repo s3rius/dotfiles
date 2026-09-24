@@ -23,3 +23,18 @@ hl.window_rule({
     match = { initial_title = "^Media viewer$", initial_class = "^org.telegram.desktop$" },
     no_anim = true,
 })
+
+hl.window_rule({
+    name = "working-kde-connect",
+    match = { initial_title = "^KDE Connect Daemon$", initial_class = "^org.kde.kdeconnect.daemon$" },
+    float = true,
+    move = { 0, 0 },
+    monitor = "current",
+    size = { "monitor_w", "monitor_h" },
+    pin = true,
+    no_focus = true,
+    no_blur = true,
+    no_anim = true,
+    no_shadow = true,
+    -- suppress_event = "fullscreen maximize activate activatefocus x11configurerequest",
+})

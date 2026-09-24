@@ -6,7 +6,6 @@ hl.config({
         kb_options = "grp:caps_toggle",
         kb_rules = "",
         follow_mouse = 1,
-        float_switch_override_focus = true,
         sensitivity = 0,
 
         touchpad = {

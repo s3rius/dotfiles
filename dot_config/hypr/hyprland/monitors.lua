@@ -28,9 +28,10 @@ hl.monitor({
     output = "desc:Samsung Electric Company SAMSUNG 0x01000E00",
     mode = "3840x2160@60",
     position = "-3840x0",
-    scale = 1,
+    disabled = true,
+    scale = 2,
     cm = "auto",
-    mirror = ""
+    mirror = "",
 })
 
 hl.monitor({
@@ -39,6 +40,7 @@ hl.monitor({
     position = "0x0",
     scale = 1,
     cm = "auto",
+    mirror = ""
 })
 
 hl.monitor({

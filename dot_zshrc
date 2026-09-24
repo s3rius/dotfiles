@@ -72,6 +72,7 @@ plugins=(git sudo docker docker-compose man autojump git-flow gpg-agent archlinu
 
 source $ZSH/oh-my-zsh.sh
 alias ls="eza --icons=always --group-directories-first --color=always --git"
+alias uwu="uv"
 alias l="ls -la"
 alias vim=$EDITOR
 alias rcheck="cargo check && fd .rs -F | xargs touch && cargo clippy && cargo test"
@@ -88,10 +89,11 @@ alias dpsq="docker ps -aq"
 alias poop='git push origin "$(git branch | grep "\*" | cut -d " " -f2)"'
 alias vommit='git commit -sS'
 alias eat_shit='git pull origin "$(git branch | grep "\*" | cut -d " " -f2)"'
-alias cat="bat"
+alias cat="bat --color=auto"
 alias dips='docker compose ps -q | xargs docker inspect -f "{{.Name}} {{range.NetworkSettings.Networks}}{{.IPAddress}}{{end}}"'
 alias мшь="$EDITOR"
 alias tf="terraform"
+alias jjab="jj absorb"
 # User configuration
 
 # export MANPATH="/usr/local/man:$MANPATH"
@@ -135,3 +137,5 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 # pnpm end
+#
+# unset HISTFILE
