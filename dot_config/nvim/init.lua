@@ -151,7 +151,7 @@ require("hop").setup()
 vim.keymap.set({ "n", "o", "v" }, "<leader><leader>w", "<cmd>HopWordAC<CR>",
 	{ noremap = true, desc = "EasyMotion forward" })
 vim.keymap.set({ "n", "o", "v" }, "<leader><leader>b", "<cmd>HopWordBC<CR>",
-	{ noremap = true, desc = "Easy motion backward" })
+	{ noremap = true, desc = "EasyMotion backward" })
 
 local git_utils = require("utils.git")
 git_utils.setup()

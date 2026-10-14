@@ -6,8 +6,8 @@ function hdmi(enabled)
             position = "-3840x0",
             scale = 1,
             cm = "auto",
-            disabled = false
-            -- mirror = "desc:ASUSTek COMPUTER INC VG279Q5R TALMDW005891"
+            disabled = false,
+            -- mirror = "desc:ASUSTek COMPUTER INC VG279Q5R TALMDW005892"
         })
     else
         hl.monitor({

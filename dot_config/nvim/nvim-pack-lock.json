@@ -5,7 +5,7 @@
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "base16-nvim": {
-      "rev": "09944b3120451d2881dc8cfb13c85c11949f477d",
+      "rev": "feefc7e2a7bc7c2d814be1cc4b37ed599c52dad1",
       "src": "https://github.com/RRethy/base16-nvim"
     },
     "blink-copilot": {
@@ -46,7 +46,7 @@
       "src": "https://github.com/zbirenbaum/copilot-cmp"
     },
     "copilot.lua": {
-      "rev": "69fa45f8bcde5aaf436b43ff208c36d7c6ee5b42",
+      "rev": "9c8b172570105d31ff707cb0d62897f79c2ddb1f",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "gitmoji.nvim": {
@@ -62,7 +62,7 @@
       "src": "https://github.com/smoka7/hop.nvim"
     },
     "kitty-scrollback.nvim": {
-      "rev": "5a163bfeb789c1a2bfa143b0e78b02caa233bc43",
+      "rev": "4994c85e0f291598d0748488653c83cb698fd281",
       "src": "https://github.com/mikesmithgh/kitty-scrollback.nvim"
     },
     "kubernetes.nvim": {
@@ -78,11 +78,11 @@
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-lspconfig": {
-      "rev": "84b6b6c3f13cb34a6c8a0354b0da4c67d8ccf867",
+      "rev": "3e8d598d3b5f8338a41699c436e5fa11d2666cf0",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "5cb0114e6242625db56dd6440e945ed1ece10bc7",
+      "rev": "e6be2ff65d89df5039cad7a422600757bbf81d02",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons.nvim": {
@@ -98,7 +98,7 @@
       "src": "https://github.com/folke/snacks.nvim"
     },
     "token": {
-      "rev": "86e66d9ab7c74d53e7ac56a02b7f8bee56196cda",
+      "rev": "ce7e1e8bc09a70cf8acfb94e797e7177b1f3b42c",
       "src": "https://github.com/ThorstenRhau/token"
     },
     "trouble.nvim": {
