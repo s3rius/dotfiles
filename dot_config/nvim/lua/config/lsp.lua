@@ -143,6 +143,7 @@ enable_with_capsabilities(
 		"texlab",
 		"marksman",
 		"terraformls",
+		"tofu_ls",
 		"gopls",
 		"lexical",
 		"tombi",

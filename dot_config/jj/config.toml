@@ -17,9 +17,6 @@ concat(
 [remotes.origin]
 auto-track-bookmarks = "*"
 
-[git]
-sign-on-push = false
-
 [signing]
 backend = "gpg"
 key = "s3riussan@gmail.com"

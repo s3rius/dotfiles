@@ -18,7 +18,7 @@ hl.config({
         },
 
         tablet = {
-            output = "eDP-1",
+            output = "desc:ASUSTek COMPUTER INC VG279Q5R TALMDW005892",
         },
     },
 

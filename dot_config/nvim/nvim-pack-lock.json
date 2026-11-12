@@ -5,7 +5,7 @@
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "base16-nvim": {
-      "rev": "feefc7e2a7bc7c2d814be1cc4b37ed599c52dad1",
+      "rev": "c00467b7df50cc70004f6518c7da71032dc6e258",
       "src": "https://github.com/RRethy/base16-nvim"
     },
     "blink-copilot": {
@@ -26,36 +26,32 @@
       "src": "https://github.com/catppuccin/nvim"
     },
     "cmp-cmdline": {
-      "rev": "d126061",
+      "rev": "d126061b624e0af6c3a556428712dd4d4194ec6d",
       "src": "https://github.com/hrsh7th/cmp-cmdline"
     },
     "cmp-nvim-lsp": {
-      "rev": "cbc7b02",
+      "rev": "cd4ee08a988deb47ac3726f418fb27fe1a95729d",
       "src": "https://github.com/hrsh7th/cmp-nvim-lsp"
     },
     "cmp-path": {
-      "rev": "c642487",
+      "rev": "c642487086dbd9a93160e1679a1327be111cbc25",
       "src": "https://github.com/hrsh7th/cmp-path"
     },
     "cmp-vsnip": {
-      "rev": "989a8a7",
+      "rev": "989a8a73c44e926199bfd05fa7a516d51f2d2752",
       "src": "https://github.com/hrsh7th/cmp-vsnip"
     },
     "copilot-cmp": {
-      "rev": "15fc12a",
+      "rev": "15fc12af3d0109fa76b60b5cffa1373697e261d1",
       "src": "https://github.com/zbirenbaum/copilot-cmp"
     },
     "copilot.lua": {
-      "rev": "9c8b172570105d31ff707cb0d62897f79c2ddb1f",
+      "rev": "3547efbff9adeecbd9d431c0a2a8707b7f6a4131",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "gitmoji.nvim": {
       "rev": "3339f97b12e923de77331e09cd427b19139e306f",
       "src": "https://github.com/Dynge/gitmoji.nvim"
-    },
-    "gruvbox-flat.nvim": {
-      "rev": "1dc35c8",
-      "src": "https://github.com/eddyekofo94/gruvbox-flat.nvim"
     },
     "hop.nvim": {
       "rev": "6e83486f351066e38c3ae9daad2a4f01dfb262ad",
@@ -70,27 +66,27 @@
       "src": "https://github.com/diogo464/kubernetes.nvim"
     },
     "nvim-autopairs": {
-      "rev": "430522f95fe4fb7c511ec64f8c1a90cc6a66c05c",
+      "rev": "3172f40c16563db871a58f20d205c710ad782311",
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-cmp": {
-      "rev": "2ffe79f1f021def8dd1fcd81deb16f1bb0d989f3",
+      "rev": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-lspconfig": {
-      "rev": "3e8d598d3b5f8338a41699c436e5fa11d2666cf0",
+      "rev": "443d92c6bea761ab54cdde46fb197a2b4d614bdd",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "e6be2ff65d89df5039cad7a422600757bbf81d02",
+      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons.nvim": {
-      "rev": "50b5b06",
+      "rev": "50b5b06bff13a9b4eab946de7c7033649a6618a1",
       "src": "https://github.com/jacobdot/nvim-web-devicons.nvim"
     },
     "oil.nvim": {
-      "rev": "b73018b75affd13fa38e2fc94ef753b465f770d7",
+      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "snacks.nvim": {
@@ -98,7 +94,7 @@
       "src": "https://github.com/folke/snacks.nvim"
     },
     "token": {
-      "rev": "ce7e1e8bc09a70cf8acfb94e797e7177b1f3b42c",
+      "rev": "e0c4c72479ef9c4140e91e0aa5dc8f63beae6b20",
       "src": "https://github.com/ThorstenRhau/token"
     },
     "trouble.nvim": {
@@ -118,11 +114,11 @@
       "src": "https://github.com/vim-polyglot/vim-polyglot"
     },
     "vim-vsnip": {
-      "rev": "9bcfabe",
+      "rev": "9bcfabea653abdcdac584283b5097c3f8760abaa",
       "src": "https://github.com/hrsh7th/vim-vsnip"
     },
     "which-key.nvim": {
-      "rev": "3aab214",
+      "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",
       "src": "https://github.com/folke/which-key.nvim"
     }
   }
