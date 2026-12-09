@@ -142,7 +142,6 @@ enable_with_capsabilities(
 		"kotlin_language_server",
 		"texlab",
 		"marksman",
-		"terraformls",
 		"tofu_ls",
 		"gopls",
 		"lexical",

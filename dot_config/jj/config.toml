@@ -5,7 +5,7 @@ name = "Pavel Kirilin"
 email = "s3riussan@gmail.com"
 
 [templates]
-commit_trailers = "if(signature, 'Signed-off-by: ' ++ signature.display(), '')"
+commit_trailers = "if(signature, 'Signed-off-by: ' ++ committer, '')"
 draft_commit_description = """
 concat(
   builtin_draft_commit_description,
@@ -20,7 +20,7 @@ auto-track-bookmarks = "*"
 [signing]
 backend = "ssh"
 behavior = "own"
-key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDjKJ4fToOFgb2dHQQQhKUmTbryjgpYzn2jVtJ0WOaHie9FaCYN3nAbekg+ZTjL5QdLI3RxhI88eIUmeDJ1hBuQgMd70v4VrIyxxLtSCJ+UQVn3qZELv9/uSjgnq2pJeu9vJSNsprJ9SP3bgExZHCa83JlXqi0sfLkvH7nMzhkJwa6aF2uJLQlebmdlV9zm+cg0XV/Asoi95CuhO7dx2Qln5gMUZD99MPQioxD0w+IEf1KyzzOzxNy3C6hQnCXt5VLl6K7OZXx8bArUWIffJJhcH6Gjmk4pj7aCSvqbalg72/1yeSv5Ns0oo4q1G/li1QlLg3u+SBZIHr0t+wAH3MkJ0TuW0Ob2hQgTt0bI8W084KYbpTVpq9NYdQORC8/QFh4ZRH4sXEq+GLVRZABsKkCDEqNi8yJJ5pm1icm9DsOeF7f0/6zz+bI+uLFDOyHq4VifvKL0akmaiTiKN+RCP2ujfAzBFOx2+rzhX80YHnTqRAV+WnQ/FF2u7pNJJDUOyoUwPsH9Oi8L5BPzwNL7EBAcu4hlsHMI1mmYeT+20wARCNNsejFtOTx+piaaGMdbwPVw0T9nVQTNDmt9nYPL2HId2bKGEGcsTzMpp9FE8PjAIltgJmym8A5YtIcPeZmODkcTxdbk+bn1IUvWW9wOa3KCSHlYc0SzSfwFizagbGuh1w== default"
+key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDjKJ4fToOFgb2dHQQQhKUmTbryjgpYzn2jVtJ0WOaHie9FaCYN3nAbekg+ZTjL5QdLI3RxhI88eIUmeDJ1hBuQgMd70v4VrIyxxLtSCJ+UQVn3qZELv9/uSjgnq2pJeu9vJSNsprJ9SP3bgExZHCa83JlXqi0sfLkvH7nMzhkJwa6aF2uJLQlebmdlV9zm+cg0XV/Asoi95CuhO7dx2Qln5gMUZD99MPQioxD0w+IEf1KyzzOzxNy3C6hQnCXt5VLl6K7OZXx8bArUWIffJJhcH6Gjmk4pj7aCSvqbalg72/1yeSv5Ns0oo4q1G/li1QlLg3u+SBZIHr0t+wAH3MkJ0TuW0Ob2hQgTt0bI8W084KYbpTVpq9NYdQORC8/QFh4ZRH4sXEq+GLVRZABsKkCDEqNi8yJJ5pm1icm9DsOeF7f0/6zz+bI+uLFDOyHq4VifvKL0akmaiTiKN+RCP2ujfAzBFOx2+rzhX80YHnTqRAV+WnQ/FF2u7pNJJDUOyoUwPsH9Oi8L5BPzwNL7EBAcu4hlsHMI1mmYeT+20wARCNNsejFtOTx+piaaGMdbwPVw0T9nVQTNDmt9nYPL2HId2bKGEGcsTzMpp9FE8PjAIltgJmym8A5YtIcPeZmODkcTxdbk+bn1IUvWW9wOa3KCSHlYc0SzSfwFizagbGuh1w== s3riussan@gmail.com"
 
 [ui]
 default-command = "log"

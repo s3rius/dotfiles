@@ -5,7 +5,7 @@
       "src": "https://github.com/L3MON4D3/LuaSnip"
     },
     "base16-nvim": {
-      "rev": "c00467b7df50cc70004f6518c7da71032dc6e258",
+      "rev": "9c56a279357d39b8d2f07089d925ee9914572ba5",
       "src": "https://github.com/RRethy/base16-nvim"
     },
     "blink-copilot": {
@@ -18,7 +18,7 @@
       "version": "1.0.0 - 2.0.0"
     },
     "blink.lib": {
-      "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
       "src": "https://github.com/saghen/blink.lib"
     },
     "catppuccin": {
@@ -46,7 +46,7 @@
       "src": "https://github.com/zbirenbaum/copilot-cmp"
     },
     "copilot.lua": {
-      "rev": "3547efbff9adeecbd9d431c0a2a8707b7f6a4131",
+      "rev": "6b47f917629df67daaf8219248f93df942a5657c",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "gitmoji.nvim": {
@@ -62,7 +62,7 @@
       "src": "https://github.com/mikesmithgh/kitty-scrollback.nvim"
     },
     "kubernetes.nvim": {
-      "rev": "44daf998345628a1a7034e3aaa31f4e05e4dde7c",
+      "rev": "6bd4dc6d6367eb7e6811b217d8af383e6959717b",
       "src": "https://github.com/diogo464/kubernetes.nvim"
     },
     "nvim-autopairs": {
@@ -74,11 +74,11 @@
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-lspconfig": {
-      "rev": "443d92c6bea761ab54cdde46fb197a2b4d614bdd",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-treesitter": {
-      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-web-devicons.nvim": {
@@ -86,19 +86,19 @@
       "src": "https://github.com/jacobdot/nvim-web-devicons.nvim"
     },
     "oil.nvim": {
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
+      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "snacks.nvim": {
-      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "rev": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "token": {
-      "rev": "e0c4c72479ef9c4140e91e0aa5dc8f63beae6b20",
+      "rev": "a2804b1785d859c66c7d7890bd4b1403a8f048c1",
       "src": "https://github.com/ThorstenRhau/token"
     },
     "trouble.nvim": {
-      "rev": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
+      "rev": "2013559c707ee997a205b29fb21cdde058bb9ad7",
       "src": "https://github.com/folke/trouble.nvim"
     },
     "venv-selector.nvim": {
